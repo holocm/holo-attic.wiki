@@ -6,6 +6,6 @@ A list of similar applications that I found:
 
 Other small CM solutions:
 
-* [https://walterdejong.github.io/synctool/doc/single.html](Synctool)
-* [http://www.nico.schottelius.org/software/cdist/](cdist)
-* [http://bundlewrap.org/](BundleWrap)
+* [synctool](https://walterdejong.github.io/synctool/doc/single.html)
+* [cdist](http://www.nico.schottelius.org/software/cdist/)
+* [BundleWrap](http://bundlewrap.org/)
